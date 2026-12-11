@@ -260,6 +260,9 @@ MAZTIC,https://github.com/abagames/petit-game-lib/raw/master/docs/screenshots/ma
 springcar,https://raw.githubusercontent.com/abagames/jsgame256/master/docs/springcar.png,https://abagames.github.io/jsgame256/springcar.html,play,one_button
 inoutcar,https://raw.githubusercontent.com/abagames/jsgame256/master/docs/inoutcar.png,https://abagames.github.io/jsgame256/inoutcar.html,play,one_button
 lineart,https://raw.githubusercontent.com/abagames/jsgame256/master/docs/lineart.png,https://abagames.github.io/jsgame256/lineart.html,play,one_button
+DAWN LINE,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/dawn-line/screenshot.gif,https://abagames.itch.io/dawn-line,detail,browser
+EMBER HAWK,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/ember-hawk/screenshot.gif,https://abagames.itch.io/ember-hawk,detail,browser
+SWATH,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/swath/screenshot.gif,https://abagames.itch.io/swath,detail,browser
 WRECKFALL,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/wreckfall/screenshot.gif,https://abagames.itch.io/wreckfall,detail,browser
 PARALLAXIA,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/parallaxia/screenshot.gif,https://abagames.github.io/agentic-gamedev-games/parallaxia/,play,browser
 OVERTURN,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/overturn/screenshot.gif,https://abagames.github.io/agentic-gamedev-games/overturn/,play,browser
@@ -269,6 +272,9 @@ SKYHAUL,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/skyhaul/
 PILEUP,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/pileup/screenshot.gif,https://abagames.github.io/agentic-gamedev-games/pileup/,play,browser
 TWIN VECTOR,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/twin-vector/screenshot.gif,https://abagames.github.io/agentic-gamedev-games/twin-vector/,play,browser
 DRAFT LINE,https://github.com/abagames/agentic-gamedev-games/raw/main/docs/draft-line/screenshot.gif,https://abagames.itch.io/draft-line,detail,browser
+VOLT KEEPER,https://github.com/abagames/crisp-game-lib-12-games/raw/main/docs/volt-keeper/screenshot.gif,https://abagames.github.io/crisp-game-lib-12-games/volt-keeper/,play,browser
+COMET SLASH,https://github.com/abagames/crisp-game-lib-12-games/raw/main/docs/comet-slash/screenshot.gif,https://abagames.github.io/crisp-game-lib-12-games/comet-slash/,play,browser
+CHAIN DRIFT,https://github.com/abagames/crisp-game-lib-12-games/raw/main/docs/chain-drift/screenshot.gif,https://abagames.github.io/crisp-game-lib-12-games/chain-drift/,play,browser
 Blasnake,https://abagames.github.io/vibe-game-coding-testbed/screenshots/blasnake_screenshot.gif,https://abagames.itch.io/blasnake,detail,browser
 1x111,https://github.com/abagames/1x111/raw/main/docs/1x111.gif,https://abagames.itch.io/1x111,detail,browser
 Warp Chase Holdline,https://github.com/abagames/ai-builds-games-humans-refine/raw/main/docs/games/warp-chase-holdline/screenshot.gif,https://abagames.github.io/ai-builds-games-humans-refine/games/warp-chase-holdline/build/web/index.html,play,browser
